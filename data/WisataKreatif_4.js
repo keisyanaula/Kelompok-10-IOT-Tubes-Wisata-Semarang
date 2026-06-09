@@ -1,0 +1,1 @@
+var json_WisataKreatif_4 = {"type":"FeatureCollection","name":"WisataKreatif_4","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"tourism":"artwork","name":"Kampung Pelangi (rainbow village)","Tiket Masuk":"free"},"geometry":{"type":"Point","coordinates":[110.4084912,-6.9877873]}}]}
